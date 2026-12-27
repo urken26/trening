@@ -1,0 +1,11 @@
+{
+  "name": "Trening",
+  "short_name": "Trening",
+  "lang": "nn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f1ec",
+  "theme_color": "#f3f1ec",
+  "icons": [{ "src": "ikon.png", "sizes": "512x512", "type": "image/png" }]
+}
